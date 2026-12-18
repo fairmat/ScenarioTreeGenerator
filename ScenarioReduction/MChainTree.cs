@@ -16,6 +16,7 @@
  */
 using System;
 using System.Collections.Generic;
+using DVPLI;
 
 namespace ScenarioReduction
 {
@@ -101,7 +102,7 @@ namespace ScenarioReduction
                             {
                                 TreeNode tn = new TreeNode(t - 1,
                                                            entry_node,
-                                                           mcProb[(int)entry_node.Value[0], state] * entry_node.Probability);
+                                                           mcProb[LegacyCast.ToInt32(entry_node.Value[0]), state] * entry_node.Probability);
 
                                 tn.Value = new float[1];
                                 tn.Value[0] = state;
