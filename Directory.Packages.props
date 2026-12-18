@@ -16,6 +16,7 @@
     <PackageVersion Include="Fairmat.Dvpl.DVPLInterfaces" Version="$(FairmatDepsVersion)" />
     <PackageVersion Include="Fairmat.Dvpl.DVPLSolverC" Version="$(FairmatDepsVersion)" />
     <PackageVersion Include="Fairmat.Dvpl.DVPLUtils" Version="$(FairmatDepsVersion)" />
+    <PackageVersion Include="Fairmat.Dvpl.SolverBase" Version="$(FairmatDepsVersion)" />
   </ItemGroup>
 
   <ItemGroup>

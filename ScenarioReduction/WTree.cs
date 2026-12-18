@@ -17,6 +17,7 @@
 using System;
 using System.Collections.Generic;
 using System.Text;
+using DVPLI;
 
 namespace ScenarioReduction
 {
@@ -102,7 +103,7 @@ namespace ScenarioReduction
                 }
 
                 tn.Attributes = new string[1];
-                tn.Attributes[0] = ((WTypes)tn.Value[0]).ToString();
+                tn.Attributes[0] = ((WTypes)LegacyCast.ToInt32(tn.Value[0])).ToString();
 
                 predecessor = tn;
                 Add(tn);
@@ -126,13 +127,13 @@ namespace ScenarioReduction
                             {
                                 TreeNode tn = new TreeNode(t - 1,
                                                            entry_node,
-                                                           this.mcProbability[(int)entry_node.Value[0], weather] * entry_node.Probability);
+                                                           this.mcProbability[LegacyCast.ToInt32(entry_node.Value[0]), weather] * entry_node.Probability);
 
                                 tn.Value = new float[1];
                                 tn.Value[0] = weather;
 
                                 tn.Attributes = new string[1];
-                                tn.Attributes[0] = ((WTypes)tn.Value[0]).ToString();
+                                tn.Attributes[0] = ((WTypes)LegacyCast.ToInt32(tn.Value[0])).ToString();
 
                                 Add(tn);
                                 if (t == eventEnd[subdivisions])
@@ -156,7 +157,7 @@ namespace ScenarioReduction
                                 tn.Value[0] = weather;
 
                                 tn.Attributes = new string[1];
-                                tn.Attributes[0] = ((WTypes)tn.Value[0]).ToString();
+                                tn.Attributes[0] = ((WTypes)LegacyCast.ToInt32(tn.Value[0])).ToString();
 
                                 Add(tn);
 
